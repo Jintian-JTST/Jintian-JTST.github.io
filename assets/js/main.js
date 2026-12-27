@@ -115,17 +115,30 @@
     let particles = [];
     let inView = scene.getBoundingClientRect().bottom > 0;
     const toggle = document.querySelector('[data-motion-toggle]');
+    let collapse = null; // { x, y, age } after a click on the dark
+
+    function pulled(x, y) {
+      if (!collapse) return [x, y];
+      const dx = collapse.x - x;
+      const dy = collapse.y - y;
+      const reach = Math.max(0, 1 - Math.hypot(dx, dy) / 440);
+      const k = Math.sin(Math.PI * collapse.age / 1400) * reach * .94;
+      return [x + dx * k, y + dy * k];
+    }
 
     // Pin-prick stars that twinkle, plus a few soft motes drifting upward like plankton.
     function paint(delta) {
       ctx.clearRect(0, 0, width, height);
+      if (collapse) {
+        collapse.age += delta;
+        if (collapse.age >= 1400) collapse = null;
+      }
       particles.forEach((p) => {
         p.phase += delta * p.speed;
         if (p.mote) {
           p.y -= delta * p.rise;
           if (p.y < -.05) { p.y = 1.05; p.x = Math.random(); }
-          const x = p.x * width + Math.sin(p.phase) * 18;
-          const y = p.y * height;
+          const [x, y] = pulled(p.x * width + Math.sin(p.phase) * 18, p.y * height);
           const alpha = p.alpha * (.7 + Math.sin(p.phase * 1.7) * .3);
           const glow = ctx.createRadialGradient(x, y, 0, x, y, p.size * 6);
           glow.addColorStop(0, 'rgba(160,240,232,' + alpha + ')');
@@ -140,7 +153,8 @@
         const alpha = p.alpha * (.55 + Math.sin(p.phase) * .45);
         ctx.fillStyle = 'rgba(225,238,240,' + alpha + ')';
         ctx.beginPath();
-        ctx.arc(p.x * width, p.y * height, p.size, 0, Math.PI * 2);
+        const [sx, sy] = pulled(p.x * width, p.y * height);
+        ctx.arc(sx, sy, p.size, 0, Math.PI * 2);
         ctx.fill();
       });
     }
@@ -195,6 +209,11 @@
         sync();
       }).observe(scene);
     }
+    scene.addEventListener('click', (event) => {
+      if (!shouldAnimate()) return;
+      const rect = canvas.getBoundingClientRect();
+      collapse = { x: event.clientX - rect.left, y: event.clientY - rect.top, age: 0 };
+    });
     window.addEventListener('resize', resize, { passive: true });
     document.addEventListener('visibilitychange', sync);
     reducedMotion.addEventListener('change', sync);

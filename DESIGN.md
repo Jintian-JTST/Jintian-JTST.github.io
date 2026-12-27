@@ -17,17 +17,22 @@ directly; no package installation or frontend build is needed.
 
 ## Project media
 
-Run `python scripts/build-covers.py` to regenerate the seven self-contained SVG
-concept illustrations. It uses only Python's standard library and embeds the
-existing curated photos/logo without modifying the originals. Covers are labelled
-as concepts; scientific evidence remains in separate, uncropped figures.
+Thumbnails are real evidence, never illustrations. `python scripts/build-specimens.py`
+(needs Pillow) rebuilds `assets/projects/specimens/` from photos, screenshots and
+result plots. Plots are colour-inverted with hue kept so they sit on the dark page;
+project pages keep the untouched originals.
 
 The Oxford Physics library owns its content, data and `.oxford-library` layouts.
 Changes to shared navigation and buttons should also be checked against that page.
-The redesigned Projects gallery includes its academic resources group using
-`covers/oxford-physics.svg`. A `work-card featured-work` inside a `directory-grid`
-provides the full-width library gateway. The library keeps its own resource
-index, reading pages and scripts.
+
+## Home index and log
+
+Below the hero the home page is one numbered index: each row shows its thumbnail
+in the right column on hover or focus (inline on narrow screens). `/log/` is the
+dated record; add new work there first. IBM Plex Mono (self-hosted, OFL) is used
+for numbers, dates and labels only. Clicking the dark hero pulls nearby stars
+towards the pointer for 1.4 s; it is intentionally unlabelled and off with reduced
+motion.
 
 ## Opening
 
