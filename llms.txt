@@ -17,6 +17,7 @@
 - [Oxford Physics study library](https://jintian-jtst.github.io/projects/oxford-physics/): 526 curated resources across 43 courses, including a 183-page first-year answer book written by Jintian Wang.
 
 - [Wave packet in a box](https://jintian-jtst.github.io/projects/wave-packet/): browser Crank–Nicolson solver for the 1D time-dependent Schrödinger equation.
+- [3D printer](https://jintian-jtst.github.io/projects/small-tools-and-experiments/#printer): self-assembled Dayu Spa FDM printer, with photos.
 - [Same-screen chess](https://jintian-jtst.github.io/chess-clock/): two players on one phone, with clocks.
 
 ## Engineering, competitions and awards
