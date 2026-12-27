@@ -44,7 +44,7 @@ def shell(title: str, body: str, *, reader: bool = False, extra_head: str = "") 
   <a class="library-skip" href="#library-main">跳至内容</a>
   <header class="navbar"><div class="container nav-inner">
     <a class="brand" href="/" aria-label="Jintian JTST home"><span class="logo" aria-hidden="true"></span><span>Jintian JTST</span></a>
-    <nav class="nav-links" aria-label="Primary navigation"><a href="/">Home</a><a class="active" aria-current="page" href="/projects/">Projects</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+    <nav class="nav-links" aria-label="Primary navigation"><a href="/">Home</a><a class="active" aria-current="page" href="/projects/">Projects</a><a href="/log/">Log</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
   </div></header>
   <main id="library-main" class="container library-main">{body}</main>
   <footer class="footer"><div class="container footer-inner"><div>© <span data-year>2026</span> Jintian JTST</div><a class="small-link" href="{ROOT}">Oxford Physics</a></div></footer>

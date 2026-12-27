@@ -32,6 +32,7 @@
 <nav aria-label="Primary navigation" class="nav-links">
 <a aria-current="page" class="active" href="/">Home</a>
 <a href="/projects/">Projects</a>
+<a href="/log/">Log</a>
 <a href="/about/">About</a>
 <a href="/contact/">Contact</a>
 </nav>
@@ -47,48 +48,53 @@
 </section>
 <div class="home-content">
 <section class="home-introduction" id="homeIntroduction">
-<div class="container intro-grid">
-<div data-reveal=""><p class="eyebrow">01 / Introduction</p><p class="intro-location">Exeter College<br/>University of Oxford</p></div>
-<div data-reveal="">
-<h2>Jintian Wang.<br/><span>Physics, code &amp; the space between.</span></h2>
-<p class="lead">I'm an Oxford Physics student working across computational physics, simulation, interactive systems and hardware.</p>
-<div class="hero-actions">
-<a class="button primary" data-magnetic="" href="#selectedWork">Explore my work <span aria-hidden="true" class="button-arrow">↗</span></a>
-<a class="button" href="/assets/cv/Jintian-Wang-CV.pdf" rel="noopener" target="_blank">Public CV <span aria-hidden="true" class="button-arrow">↗</span></a>
-</div>
-</div>
-</div>
-</section>
-<section class="selected-work" id="selectedWork">
 <div class="container">
-<div class="section-head" data-reveal="">
-<div><p class="eyebrow">02 / Selected work</p><h2>Ideas, made tangible.</h2><p>Research, interaction and software — with the code and evidence behind them.</p></div>
-<a class="small-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a>
-</div>
-<div class="selected-work-grid">
-<a class="work-card featured-work" data-reveal="" href="/projects/muon-g2-toy-monte-carlo/">
-<div class="work-cover"><img alt="Concept illustration combining a decay waveform and magnetic field lines" class="cover-art" decoding="async" height="1000" loading="lazy" src="/assets/projects/covers/muon-g2.svg" width="1600"/><span aria-hidden="true" class="cover-open">↗</span></div>
-<div class="work-copy"><div class="work-meta"><span>Research / 01</span><span>2026</span></div><h3>Muon g-2<br/>&amp; PSXM modelling</h3><p>Time-spectrum fitting and a six-coil magnet modelling study. Python analysis, result plots and technical reports.</p><div class="badges"><span class="badge">Scientific computing</span><span class="badge">Modelling</span></div><span class="work-cta">Explore the research <span aria-hidden="true">↗</span></span></div>
-</a>
-<a class="work-card" data-reveal="" href="/projects/vr-hand-interaction-prototype/">
-<div class="work-cover"><img alt="Concept cover pairing a hand skeleton with the team's real haptic glove" class="cover-art" decoding="async" height="1000" loading="lazy" src="/assets/projects/covers/second-touch.svg" width="1600"/><span aria-hidden="true" class="cover-open">↗</span></div>
-<div class="work-copy"><div class="work-meta"><span>Interactive systems / 02</span><span>2025</span></div><h3>SecondTouchReality</h3><p>A team-built gesture and hardware prototype. My work connects Python hand tracking with Unity interaction.</p><div class="badges"><span class="badge">MediaPipe</span><span class="badge">Python + Unity</span></div></div>
-</a>
-<a class="work-card" data-reveal="" href="/projects/one-tap-reality/">
-<div class="work-cover"><img alt="Concept cover showing layered album pages and a travel route" class="cover-art" decoding="async" height="1000" loading="lazy" src="/assets/projects/covers/one-tap.svg" width="1600"/><span aria-hidden="true" class="cover-open">↗</span></div>
-<div class="work-copy"><div class="work-meta"><span>Software / 03</span><span>2026</span></div><h3>OneTapReality</h3><p>A four-person AdventureX travel-album app. My front-end work covers the editor, draft recovery and saved layouts.</p><div class="badges"><span class="badge">React Native / Expo</span><span class="badge">TypeScript</span></div></div>
-</a>
-</div>
+<p class="readout"><span>Exeter College, Oxford</span><span>51.754° N 1.256° W</span></p>
+<h2>Jintian Wang.<br/><span>Physics at Oxford. I fit decay spectra, model magnets, track hands, and once rebuilt Oxford so it could be blown up.</span></h2>
+<p class="plain-links"><a href="/log/">Read the log</a><a href="/assets/cv/Jintian-Wang-CV.pdf" rel="noopener" target="_blank">CV</a><a href="mailto:jintian.wang@exeter.ox.ac.uk">Email</a></p>
 </div>
 </section>
-<section class="home-details">
-<div class="container home-interests" data-reveal="">
-<p class="eyebrow">03 / Currently exploring</p>
-<div><h2>Models. Measurements.<br/>Human interaction.</h2><p>Computational and particle physics, numerical modelling, and the interaction between software and physical devices.</p><a class="small-link" href="/about/">Background &amp; experience <span aria-hidden="true">↗</span></a></div>
+<section aria-labelledby="indexHeading" class="work-index" id="selectedWork">
+<div class="container">
+<div class="index-head"><h2 class="readout" id="indexHeading">Index of things made</h2><a class="small-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+<ol class="index-list">
+<li><a class="index-row" href="/projects/muon-g2-toy-monte-carlo/">
+<span class="index-no">01</span><span class="index-year">2026</span>
+<span class="index-body"><strong>Muon g-2 toy Monte Carlo</strong><span>10,997,770 selected positrons and a five-parameter fit.</span></span>
+<span class="index-shot"><img alt="Toy decay time spectra with five-parameter fits (colours inverted)" decoding="async" height="1000" loading="lazy" src="/assets/projects/specimens/muon.jpg" width="1600"/><span class="index-caption">fig. 01 · toy spectrum + fit</span></span></a></li>
+<li><a class="index-row" href="/projects/muon-g2-toy-monte-carlo/#psxm">
+<span class="index-no">02</span><span class="index-year">2026</span>
+<span class="index-body"><strong>PSXM steering magnet</strong><span>Six coils, least-squares currents, a 19-page report.</span></span>
+<span class="index-shot"><img alt="Magnetic field lines of the six-coil model (colours inverted)" decoding="async" height="1000" loading="lazy" src="/assets/projects/specimens/psxm.jpg" width="1600"/><span class="index-caption">fig. 02 · field lines, 2D model</span></span></a></li>
+<li><a class="index-row" href="/play/oxford-break/">
+<span class="index-no">03</span><span class="index-year">2026</span>
+<span class="index-body"><strong>Oxford Break · 炸牛津</strong><span>Oxford rebuilt from OpenStreetMap. You get a bomber. Playable.</span></span>
+<span class="index-shot"><img alt="The 3D Oxford of Oxford Break seen from above" decoding="async" height="1000" loading="lazy" src="/assets/projects/specimens/oxford-break.jpg" width="1600"/><span class="index-caption">fig. 03 · in game</span></span></a></li>
+<li><a class="index-row" href="/projects/one-tap-reality/">
+<span class="index-no">04</span><span class="index-year">2026</span>
+<span class="index-body"><strong>OneTapReality</strong><span>A travel-album app in iOS beta. I worked on the editor and draft recovery.</span></span>
+<span class="index-shot"><img alt="Three screens of the OneTapReality app" decoding="async" height="1000" loading="lazy" src="/assets/projects/specimens/onetap.jpg" width="1600"/><span class="index-caption">fig. 04 · app screens</span></span></a></li>
+<li><a class="index-row" href="/projects/vr-hand-interaction-prototype/">
+<span class="index-no">05</span><span class="index-year">2025</span>
+<span class="index-body"><strong>SecondTouchReality</strong><span>A camera reads your hand; Unity lets it grab things.</span></span>
+<span class="index-shot"><img alt="The team-built haptic glove on a workbench" decoding="async" height="1000" loading="lazy" src="/assets/projects/specimens/glove.jpg" width="1600"/><span class="index-caption">fig. 05 · team glove, 2025</span></span></a></li>
+<li><a class="index-row" href="/projects/oxford-china-forum/">
+<span class="index-no">06</span><span class="index-year">2026</span>
+<span class="index-body"><strong>Oxford China Forum</strong><span>President of the 14th forum.</span></span>
+<span class="index-shot"><img alt="Opening remarks at the Chongqing AI salon" decoding="async" height="1000" loading="lazy" src="/assets/projects/specimens/forum.jpg" width="1600"/><span class="index-caption">fig. 06 · Chongqing, 9 September 2026</span></span></a></li>
+<li><a class="index-row" href="/projects/compound-pendulum/">
+<span class="index-no">07</span><span class="index-year">2024</span>
+<span class="index-body"><strong>Pendulum in a bucket</strong><span>Linear against quadratic drag, measured in water.</span></span>
+<span class="index-shot"><img alt="Compound pendulum swinging in a water bucket" decoding="async" height="1000" loading="lazy" src="/assets/projects/specimens/pendulum.jpg" width="1600"/><span class="index-caption">fig. 07 · apparatus</span></span></a></li>
+<li><a class="index-row" href="/projects/oxford-physics/">
+<span class="index-no">08</span><span class="index-year">Open</span>
+<span class="index-body"><strong>Oxford Physics library</strong><span>Course notes, papers, lab code and my 183 pages of answers.</span></span>
+<span class="index-shot"><img alt="A fitted resonance curve from a lab data set (colours inverted)" decoding="async" height="1000" loading="lazy" src="/assets/projects/specimens/library.jpg" width="1600"/><span class="index-caption">fig. 08 · resonance fit</span></span></a></li>
+</ol>
 </div>
 </section>
-<section aria-labelledby="homeContactHeading" class="home-contact">
-<div class="container" data-reveal=""><p class="eyebrow">04 / Contact</p><div class="contact-callout"><div><h2 id="homeContactHeading">Let's exchange ideas.</h2><p>For research, projects and collaboration.</p></div><a class="button primary" data-magnetic="" href="mailto:jintian.wang@exeter.ox.ac.uk">Get in touch <span aria-hidden="true" class="button-arrow">↗</span></a></div></div>
+<section aria-label="Contact" class="home-signoff">
+<div class="container"><p class="readout">If something here is wrong, or interesting</p><a class="signoff-mail" href="mailto:jintian.wang@exeter.ox.ac.uk">jintian.wang@exeter.ox.ac.uk</a></div>
 </section>
 </div>
 </main>

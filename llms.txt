@@ -20,6 +20,7 @@
 - [President, 14th Oxford China Forum](https://jintian-jtst.github.io/projects/oxford-china-forum/): coordinates the volunteer team; co-hosted an AI salon with Zhejiang University in Chongqing, September 2026.
 
 ## Profiles
+- [Log](https://jintian-jtst.github.io/log/): dated record of research, builds, study and societies.
 - [About](https://jintian-jtst.github.io/about/)
 - [Public CV (PDF)](https://jintian-jtst.github.io/assets/cv/Jintian-Wang-CV.pdf)
 - [GitHub](https://github.com/Jintian-JTST)

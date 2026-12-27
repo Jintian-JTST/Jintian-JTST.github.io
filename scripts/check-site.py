@@ -44,7 +44,7 @@ def resolve(source, reference):
 def main():
     pages = {}
     problems = []
-    paths = [ROOT / "index.html", ROOT / "about/index.html", ROOT / "contact/index.html"]
+    paths = [ROOT / "index.html", ROOT / "about/index.html", ROOT / "contact/index.html", ROOT / "log/index.html"]
     paths.extend(sorted((ROOT / "projects").rglob("index.html")))
     for path in paths:
         page = Page()
