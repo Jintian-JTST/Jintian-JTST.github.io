@@ -12,9 +12,19 @@
 - [Oxford Break](https://jintian-jtst.github.io/play/oxford-break/): playable browser game; a stylised 3D Oxford built from OpenStreetMap data (Three.js), knocked down by bomb, helicopter or fighter jet.
 
 ## Learning & resources
-- [Scientific visualisation](https://jintian-jtst.github.io/projects/small-tools-and-experiments/): Manim physics animations.
+- [Scientific visualisation](https://jintian-jtst.github.io/projects/small-tools-and-experiments/): Manim physics animations, including two long explainers on [YouTube](https://www.youtube.com/@Jintian-JTST).
 - [Transformer learning implementation](https://jintian-jtst.github.io/projects/generative-transformer/): tutorial-based character-level decoder study.
 - [Oxford Physics study library](https://jintian-jtst.github.io/projects/oxford-physics/): 526 curated resources across 43 courses, including a 183-page first-year answer book written by Jintian Wang.
+
+- [Wave packet in a box](https://jintian-jtst.github.io/projects/wave-packet/): browser Crank–Nicolson solver for the 1D time-dependent Schrödinger equation.
+- [Same-screen chess](https://jintian-jtst.github.io/chess-clock/): two players on one phone, with clocks.
+
+## Engineering, competitions and awards
+- Optiver Optibook (November 2026): market-making bot on a simulated exchange.
+- DelayLens (OxHack, October 2026): data backend in PostgreSQL/TimescaleDB ([demo](https://www.youtube.com/watch?v=IZd4cWjbZaI)).
+- Oxford University Racing (2025–26): Electrical Engineer.
+- Exeter College: David M Webb Prize for Academic Excellence (2026); East Scholarship (2026–27).
+- School: fourth president of the Physics Club; 2025 Outstanding Graduate.
 
 ## Leadership
 - [President, 14th Oxford China Forum](https://jintian-jtst.github.io/projects/oxford-china-forum/): coordinates the volunteer team; co-hosted an AI salon with Zhejiang University in Chongqing, September 2026.
