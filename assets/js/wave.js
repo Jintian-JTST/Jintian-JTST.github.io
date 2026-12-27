@@ -82,7 +82,7 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
     const X = (j) => (j + 1) * dx * w;
-    const mid = h * 0.7, amp = h * 0.26 / scale;
+    const mid = h * 0.62, amp = h * 0.36 / scale;
     if (p.v0 > 0) {
       ctx.fillStyle = 'rgba(242,195,139,' + (0.12 + 0.5 * p.v0 / 6000) + ')';
       ctx.fillRect(BARRIER_FROM * w, 0, (BARRIER_TO - BARRIER_FROM) * w, h);
